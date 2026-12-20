@@ -935,6 +935,22 @@ html.ifc-loaded body{opacity:1;transition:opacity .5s ease;}
 .pack-list strong{color:var(--ivory);}
 @media(max-width:560px){.pack-section{padding:10px 16px 30px;}}
 
+/* ===================== BLOG PAGE: intro, card details, popular guides ===================== */
+.blog-services h1.blog-h1-tight{margin-bottom:18px;}
+.blog-intro{max-width:820px;margin:0 auto 40px;text-align:center;font-size:16px;line-height:1.75;color:var(--slate);}
+.blog-card-topics{font-size:13.5px;color:var(--slate-dim);margin-top:10px;line-height:1.55;}
+.blog-card-count{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;color:var(--gold);}
+.blog-popular{max-width:860px;margin:60px auto 0;padding:30px 28px;border:1px solid var(--line);border-radius:16px;background:rgba(14,22,64,0.4);}
+.blog-popular h2{font-size:clamp(22px,3vw,28px);margin-bottom:8px;}
+.blog-popular > p{color:var(--slate);font-size:15px;margin-bottom:16px;}
+.blog-popular ul{list-style:none;margin:0;padding:0;}
+.blog-popular li{padding:12px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline;}
+.blog-popular li a{color:var(--ivory);font-weight:500;}
+.blog-popular li a:hover{color:var(--gold);}
+.blog-popular li span{font-size:12.5px;color:var(--gold);font-family:'IBM Plex Mono',monospace;}
+.blog-outro{max-width:820px;margin:40px auto 0;text-align:center;font-size:15.5px;line-height:1.7;color:var(--slate);}
+.blog-outro a{color:var(--gold);text-decoration:underline;}
+
 /* ===================== COOKIE CONSENT BANNER ===================== */
 .cookie-banner{
   position:fixed;left:20px;right:20px;bottom:-120px;z-index:500;
