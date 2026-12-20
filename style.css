@@ -930,6 +930,9 @@ html.ifc-loaded body{opacity:1;transition:opacity .5s ease;}
 .pack-cta{margin-top:30px;padding:28px 26px 6px;border:1px solid var(--line);border-radius:16px;background:rgba(14,22,64,0.4);}
 .pack-cta h2{margin-top:0;}
 .pack-cta a{color:var(--gold);text-decoration:underline;}
+.pack-list{max-width:780px;margin:0 0 24px;padding-left:20px;font-size:15.5px;line-height:1.7;color:var(--slate);}
+.pack-list li{margin-bottom:10px;}
+.pack-list strong{color:var(--ivory);}
 @media(max-width:560px){.pack-section{padding:10px 16px 30px;}}
 
 /* ===================== COOKIE CONSENT BANNER ===================== */
